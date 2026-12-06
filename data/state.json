@@ -1392,12 +1392,12 @@
         "10km",
         "5km"
       ],
-      "status": "접수중",
+      "status": "접수마감",
       "regOpen": "2026.08.30",
       "regClose": "2026.12.06",
       "link": "https://marathongo.co.kr/raceDetail/domestic/3rd-power-of-positivity-marathon-2026-12-12",
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "remindedAt": "2026-12-05"
     },
     "4fb5a3170480": {
@@ -1415,7 +1415,7 @@
       "regClose": "2026.11.06",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-boys-girls-head-donation-run",
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "remindedAt": "2026-11-06"
     },
     "e8420c478250": {
@@ -1434,7 +1434,7 @@
       "regClose": "2026.11.22",
       "link": "https://marathongo.co.kr/raceDetail/domestic/5th-bamseom-marathon-2026-12-13",
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "remindedAt": "2026-11-22"
     },
     "8111ed0e5819": {
@@ -1454,7 +1454,7 @@
       "regClose": "2026.11.16",
       "link": "https://marathongo.co.kr/raceDetail/domestic/36th-jinju-marathon-2026-rooted-community-run",
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "2fab654f62cc": {
       "type": "race",
@@ -1472,7 +1472,8 @@
       "regClose": "2026.12.09",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2nd-youth-relay-marathon-2026-12-19",
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06",
+      "remindedAt": "2026-12-06"
     },
     "ea1fc0ba5846": {
       "type": "race",
@@ -1490,7 +1491,7 @@
       "regClose": "2026.12.16",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-korea-season-race",
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "4c01f5f1f797": {
       "type": "race",
@@ -1545,21 +1546,6 @@
       "link": "https://marathongo.co.kr/raceDetail/domestic/9th-oceanview-gijang-sea-marathon-2027",
       "firstSeen": "2026-09-09",
       "lastSeen": "2026-09-09"
-    },
-    "8f4c1129819d": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "자유 2026 버추얼 한글런 기타",
-      "date": "2026-11-05",
-      "region": null,
-      "distances": [],
-      "status": "접수마감",
-      "regOpen": "2026.10.09",
-      "regClose": "2026.11.04",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-virtual-hanglerun",
-      "firstSeen": "2026-10-24",
-      "lastSeen": "2026-11-04",
-      "remindedAt": "2026-11-03"
     },
     "23408a4439f4": {
       "type": "race",
@@ -2503,7 +2489,7 @@
       "regClose": "2026.11.14",
       "link": "https://marathongo.co.kr/raceDetail/domestic/hwaseong-race-2026-brighter-tomorrow",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "6031059a4c12": {
       "type": "race",
@@ -2519,7 +2505,7 @@
       "regClose": "2026.11.20",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-pyeongchang-snowrun",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "39f18c5386b6": {
       "type": "race",
@@ -2536,7 +2522,7 @@
       "regClose": "2026.11.20",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-seongnam-heritage-run-90th-son-gijeong-marathon",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "6171f16674bc": {
       "type": "race",
@@ -2555,7 +2541,7 @@
       "regClose": "2026.11.26",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-yonhap-news-hanam-international-trailrun-festival",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "57dcf0f59c9a": {
       "type": "race",
@@ -2573,7 +2559,7 @@
       "regClose": "2026.11.20",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-one-more-run-final-challenge",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "45bf67c763a5": {
       "type": "race",
@@ -2589,7 +2575,7 @@
       "regClose": "2026.12.12",
       "link": "https://marathongo.co.kr/raceDetail/domestic/busan-geumjeongsanseong-trail-2026-12-13",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "16095a645187": {
       "type": "race",
@@ -2605,7 +2591,7 @@
       "regClose": "2026.12.02",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-isunshin-run-festa",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "remindedAt": "2026-12-01"
     },
     "649953ba7f4e": {
@@ -2624,7 +2610,7 @@
       "regClose": "2026.11.23",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-season-finale-marathon",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "a70a9f1f3157": {
       "type": "race",
@@ -2640,7 +2626,7 @@
       "regClose": "2026.10.09",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2nd-iljasan-trail-running-2026-12-13",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "a41231a7a781": {
       "type": "race",
@@ -2659,7 +2645,7 @@
       "regClose": "2026.12.11",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-geumsan-year-end-free-invitation-marathon",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "079ca4203d43": {
       "type": "race",
@@ -2676,7 +2662,7 @@
       "regClose": "2026.11.30",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2026-slowrun-marathon-winter-training",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "5772809dbe71": {
       "type": "race",
@@ -2692,7 +2678,7 @@
       "regClose": "2026.12.26",
       "link": "https://marathongo.co.kr/raceDetail/domestic/gyeongju-tongpo-trail-2026-12-27",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "dd31b46f2d65": {
       "type": "race",
@@ -2709,7 +2695,7 @@
       "regClose": "2026.10.15",
       "link": "https://marathongo.co.kr/raceDetail/domestic/marathon-canceled-running-festival-2026",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
     },
     "a777e7586970": {
       "type": "race",
@@ -2727,7 +2713,7 @@
       "regClose": "2026.12.08",
       "link": "https://marathongo.co.kr/raceDetail/domestic/2027-11th-new-year-sunrise-run",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "remindedAt": "2026-12-05"
     },
     "d9dbdd6d7e0d": {
@@ -2745,7 +2731,164 @@
       "regClose": "2026.12.10",
       "link": "https://marathongo.co.kr/raceDetail/domestic/19th-national-new-year-naked-marathon-2027-01-03",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05"
+      "lastSeen": "2026-12-06"
+    },
+    "12e2b56ad54b": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "제19회 제천의림지삼한초록길 알몸마라톤",
+      "date": "2027-01-10",
+      "region": "충북",
+      "distances": [
+        "7km"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.11.14",
+      "regClose": "2026.12.31",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/19th-jecheon-irimji-samhan-green-naked-marathon-2027",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "c02b11b7795c": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "제21회 여수해양마라톤",
+      "date": "2027-01-10",
+      "region": "전남",
+      "distances": [
+        "풀",
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.11.09",
+      "regClose": "2026.12.18",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/21st-yeosu-marathon-2027",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "b8342e96b1f6": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "2027 전마협 새해 동계 마라톤",
+      "date": "2027-01-10",
+      "region": "충남",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.10.12",
+      "regClose": "2026.12.30",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/2027-jeonmahyeop-newyear-winter-marathon",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "60eea73fa170": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "2027 북극곰 마라톤",
+      "date": "2027-01-23",
+      "region": "서울",
+      "distances": [
+        "하프",
+        "10km",
+        "5km"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.11.04",
+      "regClose": "2027.01.17",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/2027-polar-bear-marathon",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "b118cba36ad9": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "스노우 트레일 런 태백 2027",
+      "date": "2027-01-24",
+      "region": "강원",
+      "distances": [
+        "17k"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.11.25",
+      "regClose": "2026.12.31",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/snow-trail-run-taebaek-2027",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "0c371a1f8e4d": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "2027 동계훈련마라톤대회",
+      "date": "2027-01-30",
+      "region": "경기",
+      "distances": [
+        "하프",
+        "10km",
+        "32km"
+      ],
+      "status": "접수마감",
+      "regOpen": "2026.11.23",
+      "regClose": "2026.11.20",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/2027-winter-training-marathon",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "8a0de2e70231": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "600m 대관령시리즈 겨울편 트레일런&트레킹",
+      "date": "2027-01-30",
+      "region": "강원",
+      "distances": [
+        "10km",
+        "5km",
+        "1.2km"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.11.23",
+      "regClose": "2027.01.08",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/daegwallyeong-winter-trailrun-trekking-2027",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "d0a143c79927": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "2027 평창 대관령 알몸마라톤",
+      "date": "2027-01-31",
+      "region": "강원",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.11.19",
+      "regClose": "2027.01.31",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/2027-pyeongchang-daegwallyeong-naked-marathon",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
+    },
+    "c2088f748810": {
+      "type": "race",
+      "source": "marathongo",
+      "title": "2027 전마협 고흥 누리호 마라톤대회",
+      "date": "2027-02-13",
+      "region": "전남",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "status": "접수중",
+      "regOpen": "2026.10.16",
+      "regClose": "2027.12.01",
+      "link": "https://marathongo.co.kr/raceDetail/domestic/2027-jeonmahyeop-goheung-nuriro-marathon",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06"
     }
   }
 }
