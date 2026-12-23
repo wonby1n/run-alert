@@ -1,117 +1,5 @@
 {
   "items": {
-    "b5d8f8a2ecc7": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "2026 무주반딧불평화마라톤",
-      "date": "2026-11-22",
-      "region": "전북",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.09.01",
-      "regClose": "2026.10.28",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-muju-firefly-peace-marathon",
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-21",
-      "remindedAt": "2026-10-28"
-    },
-    "c667d1909924": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "2026 인천마라톤",
-      "date": "2026-11-22",
-      "region": "인천",
-      "distances": [
-        "풀",
-        "10km",
-        "5km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.09.07",
-      "regClose": "2026.09.21",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-incheon-marathon-asiad-stadium-start",
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-21"
-    },
-    "8b41ff24c53e": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "2026 김대중마라톤대회",
-      "date": "2026-11-22",
-      "region": "전남",
-      "distances": [
-        "하프",
-        "10km",
-        "5km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.09.01",
-      "regClose": "2026.10.01",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-kim-dae-jung-marathon",
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-21",
-      "remindedAt": "2026-10-01"
-    },
-    "12539c34922e": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "2026 서울 억새 마라톤대회",
-      "date": "2026-11-22",
-      "region": "서울",
-      "distances": [
-        "하프",
-        "10km",
-        "5km",
-        "풀"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.08.17",
-      "regClose": "2026.10.30",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-seoul-eoksapul-marathon",
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-21",
-      "remindedAt": "2026-10-30"
-    },
-    "e1ecc322e5f3": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "자이스 스마일 레이스",
-      "date": "2026-11-22",
-      "region": "서울",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.08.10",
-      "regClose": "2026.10.18",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/zeiss-smile-race-2026-11-22",
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-21",
-      "remindedAt": "2026-10-18"
-    },
-    "7aa3213219ed": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "2026 평화의숲 마라톤",
-      "date": "2026-11-22",
-      "region": "서울",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.08.03",
-      "regClose": "2026.11.15",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-peace-forest-marathon",
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-21",
-      "remindedAt": "2026-11-14"
-    },
     "95b735584171": {
       "type": "race",
       "source": "marathongo",
@@ -550,70 +438,6 @@
       "firstSeen": "2026-09-09",
       "lastSeen": "2026-09-09"
     },
-    "dce14630f008": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "100m 200m 제19회 대구광역시장기 생활체육 육상대회",
-      "date": "2026-11-22",
-      "region": "대구",
-      "distances": [
-        "10km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.10.15",
-      "regClose": "2026.11.05",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/19th-daegu-mayor-sports-athletics-2026",
-      "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-21"
-    },
-    "304b23cea144": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "이어달리기16키로 부산항일학생의거86주년기념 부산시민이어달리기",
-      "date": "2026-11-22",
-      "region": "부산",
-      "distances": [],
-      "status": "접수마감",
-      "regOpen": "2026.10.13",
-      "regClose": "2026.11.10",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/busan-port-student-uprising-86th-anniversary-citizen-relay-2026",
-      "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-21"
-    },
-    "b71bcd784cf3": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "2026 자이스 스마일 레이스",
-      "date": "2026-11-22",
-      "region": "서울",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.09.25",
-      "regClose": "2026.10.30",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-jaiss-smile-race",
-      "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-21"
-    },
-    "9e279891b756": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "제6회 고용노동부장관배 직장인마라톤대회",
-      "date": "2026-11-22",
-      "region": "경기",
-      "distances": [
-        "10km",
-        "5km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.09.09",
-      "regClose": "2026.09.30",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/6th-ministry-labor-marathon-2026",
-      "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-21"
-    },
     "5b3aa516b7d0": {
       "type": "race",
       "source": "marathongo",
@@ -701,26 +525,6 @@
       "firstSeen": "2026-11-15",
       "lastSeen": "2026-11-28",
       "remindedAt": "2026-11-27"
-    },
-    "9cb1f5c22278": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "루프 마르 백야드울트라6",
-      "date": "2026-11-22",
-      "region": "제주",
-      "distances": [
-        "풀",
-        "하프",
-        "10km",
-        "5km",
-        "6.704km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.11.01",
-      "regClose": "2026.11.20",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/mar-backyard-ultra6-2026-11-22",
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21"
     },
     "0d6dd5b13258": {
       "type": "race",
@@ -1154,7 +958,8 @@
       "regClose": "2026.12.26",
       "link": "https://marathongo.co.kr/raceDetail/domestic/gyeongju-tongpo-trail-2026-12-27",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-18",
+      "remindedAt": "2026-12-23"
     },
     "dd31b46f2d65": {
       "type": "race",
