@@ -1,22 +1,5 @@
 {
   "items": {
-    "95b735584171": {
-      "type": "race",
-      "source": "marathongo",
-      "title": "2026 무진장트레일레이스",
-      "date": "2026-11-23",
-      "region": "전북",
-      "distances": [
-        "335km"
-      ],
-      "status": "접수마감",
-      "regOpen": "2026.08.31",
-      "regClose": "2026.10.31",
-      "link": "https://marathongo.co.kr/raceDetail/domestic/2026-mujinjang-trail-pre-race",
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-22",
-      "remindedAt": "2026-10-31"
-    },
     "8ca9131244d1": {
       "type": "race",
       "source": "marathongo",
