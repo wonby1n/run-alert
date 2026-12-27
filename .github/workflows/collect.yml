@@ -2,7 +2,7 @@ name: collect
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths: [".github/workflows/collect.yml"]
   schedule:
     # 매일 09:00 KST (UTC 00:00). 하루 1회 — 상대 서버에 부담을 주지 않는다.
