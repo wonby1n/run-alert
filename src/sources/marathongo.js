@@ -26,6 +26,27 @@ const YEAR_RE = /\|\s*(\d{4})\s*(?:접수|신청)/;
 
 export function parseRow(rawText, href) {
   const text = String(rawText).replace(/\s+/g, ' ').trim();
+  // 새 카드 형식: 02.20 2027 토요일 접수중 대회명 경남 | 장소 | 시간 거리 ...
+  const card = text.match(/^(\d{1,2})\s*\.\s*(\d{1,2})\s*(\d{4})\s*[월화수목금토일]요일\s*/);
+  if (card) {
+    const body = text.slice(card[0].length);
+    const status = body.match(STATUS_RE)?.[0] ?? null;
+    const [head, , ...details] = body.split('|');
+    const name = head.trim().replace(new RegExp('^' + STATUS_RE.source), '').trim();
+    const region = [...REGIONS, '기타'].find((r) => name.endsWith(r)) ?? null;
+    const title = region ? name.slice(0, -region.length).trim() : name;
+    if (!title) return null;
+    const courses = details.join(' ').split(STATUS_RE)[0];
+    const distances = (courses.match(DISTANCE_RE) || []).map((d) => d.replace(/\s+/g, ''));
+    const period = body.match(PERIOD_RE);
+    return {
+      type: 'race', source: 'marathongo', title: title.slice(0, 120),
+      date: [card[3], card[1].padStart(2, '0'), card[2].padStart(2, '0')].join('-'),
+      region, distances: [...new Set(distances)], status,
+      regOpen: period?.[1] ?? null, regClose: period?.[2] ?? null, link: href,
+    };
+  }
+
   if (text.length < 8) return null;
 
   const dm = text.match(DATE_RE);
